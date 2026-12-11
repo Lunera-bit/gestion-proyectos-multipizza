@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+serviceAccount.json
+*.log
+.DS_Store
+
+.firebase/
+.opencode/

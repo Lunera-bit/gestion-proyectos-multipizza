@@ -1,0 +1,77 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function role() {
+      return signedIn() ? request.auth.token.role : '';
+    }
+
+    function isAdmin() {
+      return role() == 'admin';
+    }
+
+    function isAlmacen() {
+      return role() == 'almacen';
+    }
+
+    function isCaja() {
+      return role() == 'caja';
+    }
+
+    function isStaff() {
+      return signedIn() && (isAdmin() || isAlmacen() || isCaja());
+    }
+
+    function isValidRole(r) {
+      return r == 'admin' || r == 'almacen' || r == 'caja';
+    }
+
+    match /usuarios/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || isAdmin());
+      allow create, update, delete: if isAdmin() && isValidRole(request.resource.data.rol);
+    }
+
+    match /insumos/{id} {
+      allow read: if isStaff();
+      allow create, delete: if isAdmin() || isAlmacen();
+      allow update: if isAdmin()
+        || isAlmacen()
+        || (isCaja() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['stockActual']));
+    }
+
+    match /lotes/{id} {
+      allow read: if isStaff();
+      allow create, delete: if isAdmin() || isAlmacen();
+      allow update: if isAdmin()
+        || isAlmacen()
+        || (isCaja() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['cantidadDisponible']));
+    }
+
+    match /movimientos/{id} {
+      allow read: if isStaff();
+      allow create: if isStaff();
+      allow update, delete: if isAdmin();
+    }
+
+    match /productos/{id} {
+      allow read: if isStaff();
+      allow create, update, delete: if isAdmin() || isAlmacen();
+    }
+
+    match /pedidos/{id} {
+      allow read: if isStaff();
+      allow create: if isAdmin() || isCaja();
+      allow update: if isAdmin() || isCaja();
+      allow delete: if isAdmin();
+    }
+
+    match /configAlertas/{id} {
+      allow read: if isStaff();
+      allow create, update, delete: if isAdmin();
+    }
+  }
+}

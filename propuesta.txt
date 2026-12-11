@@ -1,0 +1,525 @@
+﻿
+- 
+
+FACULTAD DE INGENIERÍA Y ARQUITECTURA
+ESCUELA PROFESIONAL DE INGENIERÍA DE SISTEMAS
+
+PROYECTO EMPRENDEDOR
+
+“Propuesta de optimización de procesos operativos y control de inventarios mediante tecnologías de la información para la mejora de la eficiencia en la pizzería Multipizza, Comas, 2026”
+
+
+Autores:
+Dueñas Guzman Carlos Delpiero
+Chumbile Huaire Jaime Jhordano
+Barrientos Lupu Jhefferson Javier
+Victor Manuel Luna Lopez
+Cornejo Villaorduña Joel Manuel 
+
+Docente: 
+Mario Salamanca García
+
+Lima, Perú
+(2026)
+
+	Resumen ejecutivo 
+El presente proyecto propone el diseño e implementación de un sistema de gestión digital de inventarios y procesos operativos (TI) para la Pizzería Multipizza en Comas.
+Actualmente, el negocio presenta ineficiencias como descalces de stock, vencimientos prematuros de insumos perecibles (quesos, embutidos, vegetales) y mermas no registradas por falta de un control automatizado.
+La solución consiste en una plataforma informático-operativa (POS/ERP ligero en la nube) que automatiza el registro de ingresos/salidas de insumos, alertas de vencimiento y control de pedidos en tiempo real. El mercado objetivo son micro y pequeñas empresas gastronómicas (MIPYMES) con procesos manuales.
+La propuesta de valor radica en la reducción de mermas, optimización de costos de producción y mejora en los tiempos de atención. El modelo de negocio se basa en el incremento del margen operativo mediante la eficiencia de costos y servicios de soporte informático.
+Financieramente, el proyecto es viable al requerir una inversión inicial baja (aproximadamente S/ 4,500 en software y hardware básico), con un tiempo estimado de recuperación de la inversión a mediano plazo (6 a 12 meses) mediante el ahorro directo en mermas.
+Idea de negocio ()
+
+Análisis del problema: ¿Qué necesidad o problema resuelve?
+Ineficiencias en procesos clave: atención de pedidos, gestión de almacén y control de insumos.
+Ausencia de un registro automatizado de entradas y salidas de stock.
+Vencimiento de materia prima por falta de control en la rotación (FIFO/PEPS).
+Mermas no contabilizadas e incremento injustificado de costos operativos.
+Cuellos de botella durante horas de alta demanda.
+Necesidad: Implementar tecnologías de la información para la optimización de procesos operativos, el control digital de inventarios y la reducción de mermas.
+
+Segmento de clientes: ¿Quiénes son los beneficiarios? Mapa de empatía, buyer persona.
+Segmento:
+Micro y pequeñas empresas (MIPYMES) del sector gastronómico y pizzerías
+Administradores, dueños de locales gastronómicos y personal operativo (cocina, caja y almacén)
+Buyer Persona:
+Edad: 28–50 años
+Cargo: Administrador / Encargado de Operaciones de Multipizza
+Necesidad: Control preciso de insumos, evitar la caducidad de materia prima, reducir tiempos de atención y aumentar la rentabilidad.
+
+ODS relacionados con el problema.
+ODS 8: Trabajo decente y crecimiento económicoMejora la productividad y la eficiencia operativa en el negocio local.
+ODS 9: Industria, innovación e infraestructuraFomenta la transformación digital y el uso de tecnologías de la información en MYPEs.
+ODS 12: Producción y consumo responsablesMinimiza el desperdicio de alimentos y mermas mediante un adecuado control de rotación de insumos.
+
+Validación inicial de la necesidad. Esquema: Point of view
+POV:
+“El personal administrativo y operativo de la pizzería Multipizza necesita automatizar el control de inventarios y la gestión de pedidos mediante tecnologías de la información porque la falta de herramientas estandarizadas causa vencimiento de materia prima, descalces de stock e ineficiencia en el servicio."
+
+	Modelo de negocio
+	
+	Modelos de negocio (Business Model Canvas), con enfoque social SBC.
+	El proyecto propone un sistema POS/ERP en la nube para Multipizza que permite mejorar la gestión de inventarios y procesos operativos, controlando el stock, las mermas, los pedidos y el vencimiento de los insumos.
+	
+	
+	Propuesta de valor: Diferenciación del producto o servicio.
+	El proyecto consiste en implementar un sistema POS/ERP en la nube para Multipizza. Su función principal es facilitar el control de inventarios y las operaciones del negocio, permitiendo conocer el stock en tiempo real, registrar las mermas y pedidos, y recibir alertas sobre los productos próximos a vencer. De esta manera, buscamos mejorar la organización y eficiencia del negocio. 
+	
+	
+	
+	
+	Product-Market Fit
+	La propuesta de valor del proyecto busca brindar a Multipizza y a otras MYPEs del sector gastronómico una solución digital POS/ERP basada en la nube, que facilite la administración centralizada y ordenada de sus inventarios y actividades operativas.
+	A diferencia de los métodos convencionales, como el uso de cuadernos, archivos de Excel o registros realizados manualmente, esta herramienta permitirá consultar el stock en tiempo real, controlar el ingreso y salida de productos, registrar las mermas y recibir alertas sobre el vencimiento de los insumos. Asimismo, permitirá gestionar los pedidos de manera más rápida y organizada mediante el sistema PEPS/FIFO para mejorar la rotación de los productos.
+	
+	
+	
+	
+	¿Qué diferencia al producto?
+	Monitoreo del inventario en tiempo real: Permite verificar de forma rápida la cantidad disponible de cada insumo y mantener un mejor control del stock.
+	Avisos de próximos vencimientos: Genera alertas sobre los productos que están cerca de su fecha de caducidad, facilitando su uso oportuno.
+	Registro de mermas: Permite documentar las pérdidas de materia prima y analizar las causas que las generan para tomar medidas correctivas.
+	Uso del método PEPS/FIFO: Facilita la rotación adecuada de los insumos, dando prioridad a aquellos que fueron adquiridos primero.
+	Administración digital de pedidos: Contribuye a disminuir errores y mejora la coordinación entre las áreas de caja y cocina.
+	Gestión de información centralizada: Permite que el administrador acceda a los datos del negocio desde una plataforma en la nube, facilitando el seguimiento y la toma de decisiones.
+	Optimización de costos: Al reducir el desperdicio de insumos y prevenir problemas de desabastecimiento, ayuda a disminuir gastos y mejorar la rentabilidad del negocio.
+	Diseñado para MYPEs: ofrece una alternativa accesible, práctica y fácil de utilizar, con posibilidades de adaptarse al crecimiento y a las necesidades del negocio.
+	
+	
+	
+	
+	
+	
+	
+	
+	Análisis del entorno 
+	
+	Cinco fuerzas de Porter.3.1.1 Poder de negociación de los proveedores
+	Los insumos (queso, embutidos, vegetales) provienen de múltiples proveedores locales.
+	El poder de negociación es medio, ya que existen alternativas, pero la calidad influye en la diferenciación del producto.
+	3.1.2 Poder de negociación de los clientes
+	Los consumidores tienen muchas opciones de pizzerías y restaurantes en Comas.
+	El poder es alto, pues pueden cambiar fácilmente si el servicio es lento o los precios elevados.
+	3.1.3 Amenaza de nuevos competidores
+	El sector gastronómico es dinámico y con baja barrera de entrada.
+	La amenaza es alta, dado que nuevas pizzerías pueden surgir con propuestas innovadoras.
+	3.1.4 Amenaza de productos sustitutos
+	Sustitutos: pollerías, hamburgueserías, comida rápida.
+	La amenaza es alta, porque los clientes pueden preferir otras opciones de comida rápida.
+	3.1.5 Rivalidad entre competidores existentes
+	Alta competencia en el mercado local de pizzerías.
+	La rivalidad es muy alta, lo que obliga a diferenciarse mediante calidad, rapidez y gestión eficiente.
+	
+	Benchmarking con empresas similares.Domino’s Pizza: Uso de sistemas digitales avanzados para pedidos en línea y control de inventario.
+	Papa John’s: Estrategia de diferenciación basada en calidad de insumos y promociones digitales.
+	Pizzerías locales en Lima: Muchas aún dependen de registros manuales, lo que genera mermas y retrasos.
+	
+	Análisis PESTEL.Político: Regulaciones sanitarias y tributarias (RUC 10/20) afectan la formalización y operación.
+	Económico: Inflación en precios de insumos (queso, harina) impacta costos; necesidad de optimizar recursos.
+	Social: Tendencia creciente hacia consumo rápido y delivery; clientes valoran rapidez y calidad.
+	Tecnológico: Avances en sistemas POS/ERP y apps de delivery permiten digitalizar procesos.
+	Ecológico: Mayor conciencia sobre desperdicio de alimentos; necesidad de reducir mermas y usar empaques sostenibles.
+	Legal: Normas de inocuidad alimentaria y seguridad laboral que deben cumplirse para evitar sanciones.
+	
+	
+	FODA y Plan Estratégico 
+FODA del proyecto emprendedor 
+
+
+
+
+
+
+
+
+
+
+
+
+Plan estratégico
+
+
+a)Misión 
+
+Brindar productos de calidad con una atención rápida y eficiente, apoyándonos en herramientas tecnológicas que permitan gestionar adecuadamente los inventarios, pedidos e insumos, reduciendo así , desperdicios y mejorando las operaciones
+
+b)Visión 
+
+Ser una pizzería reconocida en Comas por la calidad de sus productos, rapidez en la atención y eficiencia en la gestión de sus recursos, incorporando tecnologías que contribuyan a un crecimiento sostenible. 
+
+c)Valores 
+
+Responsabilidad: uso adecuado de los recursos.
+Calidad: ofrecer productos e insumos en buenas condiciones.
+Eficiencia: optimizar tiempo y recursos. Innovación: utilizar tecnología para mejorar los   procesos.
+Compromiso: brindar una buena experiencia al cliente. 
+Transparencia: mantener información clara y actualizada sobre inventarios y operaciones.
+d)Estrategia 
+
+Multipizza buscará mejorar su eficiencia operativa mediante la implementación de un sistema digital de gestión de inventarios y procesos. La solución permitirá controlar las entradas y salidas de insumos, reducir mermas, evitar vencimientos y optimizar el uso de materias primas. Esto permitirá disminuir costos innecesarios y mejorar el margen operativo del negocio. 
+
+
+
+
+
+
+
+	Desarrollo del producto y producto mínimo viable (MVP)
+	
+	Definición del Producto Mínimo Viable (MVP).El Producto Mínimo Viable (MVP) consiste en una versión inicial del sistema POS/ERP en la nube para la Pizzería Multipizza.
+			Este prototipo incluye las funciones esenciales:
+	Registro digital de entradas y salidas de insumos.
+	Alertas automáticas de productos próximos a vencer.
+	Gestión básica de pedidos en tiempo real.
+	Reportes simples de inventario y mermas.
+	El objetivo es validar la utilidad del sistema en la reducción de desperdicios y mejora de la atención sin necesidad de implementar todas las funciones avanzadas desde el inicio.
+	
+	Proceso de desarrollo y pruebas con clientes.El desarrollo del MVP se plantea como un ciclo iterativo, siguiendo principios de metodologías ágiles (Scrum), para garantizar que el prototipo evolucione de acuerdo con las necesidades reales de la pizzería:
+	Diseño inicial del prototipo
+	Se define la arquitectura básica del sistema POS/ERP en la nube.
+	Se crean módulos esenciales: registro de entradas/salidas de insumos, gestión de pedidos y alertas de vencimiento.
+	Se establece una interfaz sencilla y accesible para el personal operativo.
+	Implementación piloto en Multipizza
+	El sistema se instala en un equipo de prueba dentro de la pizzería.
+	Se simulan operaciones diarias: ingreso de insumos, preparación de pedidos y control de stock.
+	Se mide la capacidad del sistema para reducir errores en registros manuales y agilizar la atención.
+	Pruebas funcionales y de usabilidad
+	Se evalúa la precisión del registro digital frente a los métodos manuales.
+	Se comprueba la efectividad de las alertas de vencimiento y la rotación PEPS/FIFO.
+	Se analiza la facilidad de uso de la interfaz por parte de administradores y personal operativo.
+	
+	Retroalimentación y ajustes al prototipo.
+	La retroalimentación es clave para transformar el MVP en un producto viable y escalable. Se plantea un ciclo de mejora continua:
+	Recopilación de comentarios
+	Administradores: evalúan la confiabilidad de los reportes y la utilidad para la toma de decisiones.
+	Personal de cocina y caja: opinan sobre la rapidez en la gestión de pedidos y la reducción de errores.
+	Encargados de almacén: verifica si el sistema facilita el control de insumos y evita vencimientos.
+	Análisis de resultados
+	Se identifican puntos críticos: lentitud en la interfaz, falta de reportes detallados o dificultades en la capacitación.
+	Se comparan métricas antes y después del uso del MVP: reducción de mermas, tiempos de atención y costos operativos.
+	Ajustes al prototipo
+	Mejorar la interfaz gráfica para hacerla más intuitiva.
+	Ampliar los reportes con indicadores clave (costos, rotación de insumos, tiempos de atención).
+	Optimizar la velocidad de respuesta del sistema en horas de alta demanda.
+	Refinar las alertas para que sean más claras y oportunas.
+	
+	Plan de marketing
+	
+	Dimensión del mercado
+	
+	Para entender el tamaño real de nuestro mercado, analizamos la oportunidad por niveles geográficos y operativos en la zona norte: 
+	
+	Mercado Total (TAM): Engloba a todas las micro y pequeñas empresas (MYPEs) de restaurantes y pizzerías a nivel nacional que necesitan digitalizar sus operaciones (más de 85,000 negocios).
+	Mercado Disponible (SAM): Se reduce a las pizzerías y negocios de comida rápida similares que operan en Lima Metropolitana y, de manera específica, en Lima Norte (alrededor de 3,500 locales).
+	Mercado Objetivo (SOM): Nuestro foco directo se concentra en las pizzerías artesanales de Ventanilla y Comas que hoy llevan sus cuentas en cuadernos o hojas de cálculo y sufren constantemente por mermas y desorden en almacén, calculadas en unos 120 establecimientos.
+	Mercado Alcanzable: Nuestra meta realista para el primer año es captar de forma directa a 5 pizzerías locales, tomando como punto de partida y sede piloto a la Pizzería Multipizza para validar el funcionamiento del sistema.
+	
+	Diseño de Investigación de mercadoObjetivo de la investigación
+	Determinar el nivel de necesidad y aceptación de un sistema digital de gestión de inventarios y procesos operativos en pizzerías y negocios gastronómicos de Comas y Lima Norte, identificando los principales problemas relacionados con el control de stock, mermas, vencimiento de insumos y gestión de pedidos.
+	Tipo de investigación
+	La investigación será de tipo descriptiva, ya que busca conocer y analizar las características, necesidades y problemas que enfrentan las pizzerías y restaurantes en la gestión de sus inventarios y operaciones diarias.
+	Enfoque de investigación
+	Se utilizará un enfoque cuantitativo y cualitativo:
+	Cuantitativo: mediante encuestas dirigidas a propietarios, administradores y encargados de negocios gastronómicos.
+	Cualitativo: mediante entrevistas para comprender con mayor profundidad las dificultades operativas y expectativas respecto al uso de tecnologías de gestión.
+	Población
+	La población estará conformada por las pizzerías y pequeños negocios gastronómicos ubicados en los distritos de Comas y Lima Norte que realizan el control de sus inventarios de forma manual o mediante herramientas básicas como hojas de cálculo. 
+	Muestra
+	Se trabajará con una muestra no probabilística por conveniencia de aproximadamente 20 establecimientos gastronómicos, seleccionados por accesibilidad y disposición para participar en el estudio. Como caso piloto principal se considerará la Pizzería Multipizza.
+	Técnicas e instrumentos de recolección de datos
+	Encuesta Dirigida a administradores y propietarios para recopilar información sobre:
+	Métodos actuales de control de inventario.
+	Frecuencia de pérdidas o mermas.
+	Problemas de desabastecimiento.
+	Uso de herramientas tecnológicas.
+	Interés en implementar un sistema digital.
+	Entrevista semiestructurada Aplicada a responsables de operación para identificar:
+	Principales dificultades en la gestión diaria.
+	Impacto de las mermas en la rentabilidad.
+	Necesidades funcionales del sistema propuesto.
+	Percepción sobre la digitalización de procesos. 
+	Variables de estudio
+	Variable
+	Indicador
+	Control de inventarios
+	Registro de entradas y salidas
+	Gestión operativa
+	Tiempo de atención y organización
+	Mermas
+	Cantidad de productos desperdiciados
+	Tecnología utilizada
+	Uso de sistemas informáticos
+	Aceptación del sistema
+	Intención de uso y satisfacción esperada
+	Resultados esperados
+	Se espera demostrar que la mayoría de los negocios gastronómicos presentan dificultades en el control de inventarios, pérdidas por vencimiento de insumos y procesos manuales poco eficientes. Asimismo, se espera evidenciar una disposición favorable hacia la implementación de herramientas tecnológicas que permitan optimizar operaciones, reducir costos y mejorar la toma de decisiones.
+	Estudio de mercado
+	El estudio de mercado de la pizzería Multipizza tiene como finalidad identificar la oportunidad de implementar un sistema POS/ERP ligero en la nube que permita mejorar el control de inventarios, reducir mermas, prevenir el vencimiento de insumos y optimizar la gestión de pedidos.
+	Mercado objetivo: La propuesta está dirigida a micro y pequeñas empresas gastronómicas de Comas y Lima Norte que utilizan cuadernos u hojas de cálculo para administrar sus operaciones. Según las estimaciones del proyecto, el mercado objetivo comprende aproximadamente 120 pizzerías artesanales de Comas y Ventanilla, con una meta inicial de alcanzar 5 establecimientos durante el primer año.
+	Necesidades del mercado: Los principales problemas identificados son los desajustes de stock, las pérdidas de materias primas, la falta de control de vencimientos y las demoras en la atención de pedidos. Estas dificultades generan costos innecesarios y afectan la eficiencia operativa.
+	Propuesta diferenciadora: A diferencia de los registros manuales, el sistema permitirá controlar las entradas y salidas de insumos en tiempo real, aplicar el método PEPS/FIFO, registrar mermas, generar alertas de vencimiento y organizar digitalmente los pedidos.
+	Validación del mercado: Se plantea realizar encuestas y entrevistas a aproximadamente 20 establecimientos gastronómicos, considerando a Multipizza como caso piloto, para evaluar sus necesidades y el nivel de aceptación de la solución tecnológica.
+	Conclusión: El mercado analizado presenta una oportunidad potencial para la digitalización de procesos operativos. La implementación inicial en Multipizza permitirá evaluar la utilidad del sistema y determinar su posible expansión a otras pizzerías de Lima Norte.
+	
+	
+	
+	
+	
+	Proyección de demanda y ventas
+	La proyección de demanda y ventas permite estimar el volumen de clientes que adoptarán la plataforma y los ingresos económicos previstos para el negocio por concepto de comercialización, implementación y suscripción del sistema POS/ERP ligero en la nube.
+	
+	Proyección de demanda y ventas
+	Para determinar la proyección de demanda e ingresos se consideraron los siguientes factores: 
+	Demanda Potencial vs. Demanda Esperada: 
+	El mercado disponible (SAM) en Lima Norte comprende aproximadamente 3,500 locales gastronómicos, mientras que el mercado objetivo (SOM) abarca 120 pizzerías artesanales de Comas y Ventanilla que actualmente registran sus operaciones de forma manual. La demanda esperada para el primer año se establece en una meta realista de 5 pizzerías locales, teniendo como sede piloto inicial a la Pizzería Multipizza.
+	Precio de Venta del Servicio (Modelo SaaS):
+	Costo de Implementación e Instalación Inicial: S/ 800.00 cobrados por única vez por cada cliente nuevo (incluye configuración de base de datos, carga de catálogo de insumos y capacitación al personal).
+	Suscripción Mensual por uso de Plataforma: S/ 150.00 mensuales por establecimiento (da acceso al sistema POS/ERP en la nube, control PEPS/FIFO, registro de mermas y alertas de vencimiento).
+	Capacidad Operativa y Recursos: El equipo técnico tiene la capacidad para realizar la puesta en marcha y dar soporte continuo de manera óptima a 5 clientes durante el primer año, incrementando la cobertura en los años posteriores.
+	Tendencias y Estacionalidad: Se contempla un crecimiento progresivo durante los primeros meses debido a la fase de pruebas y validación del prototipo MVP en Multipizza, seguido de un incremento en contrataciones hacia el segundo semestre del año por recomendación directa.
+	
+	Estimación de Captación de Clientes
+	Año 1: 5 pizzerías (incluyendo Pizzería Multipizza como caso piloto).
+	Año 2: 15 pizzerías (expansión a distritos aledaños de Lima Norte).
+	Año 3: 30 pizzerías (consolidación en el segmento de MYPEs gastronómicas).
+	Proyección de Ventas en Soles 
+	Cuadro 1: Proyección de Ingresos Anuales (Años 1 a 3)
+	
+	Cuadro 2: Desglose Progresivo Mensual de Ingresos del Año 1
+	
+	Sustento y Viabilidad Económica 
+	Atractivo de la Oferta para el Cliente: El costo de implementación y la mensualidad son altamente accesibles para las MYPEs gastronómicas. El ahorro generado por la reducción de mermas e insumos vencidos compensa ampliamente el costo de la suscripción, asegurando un tiempo de recuperación de la inversión para el cliente de entre 6 y 12 meses.
+	Escalabilidad de la Solución: Al tratarse de una solución basada en la nube, los costos marginales para incorporar nuevos clientes son reducidos, garantizando márgenes operativos sólidos para el sostenimiento y crecimiento del proyecto. 
+	Plan de Operaciones
+
+	Costo de producción
+	El costo de producción se refiere al costo de desarrollar y poner en marcha el MVP tecnológico para Multipizza. Según el presupuesto ya establecido en el informe, el costo inicial de implementación es S/ 4,500.00: S/ 3,150.00 corresponden al equipamiento de caja y cocina, y S/ 1,350.00 a la licencia e implementación inicial del sistema POS/ERP. 
+	
+Componente
+Detalle
+Monto estimado
+Equipamiento para caja y cocina
+Computadora/terminal POS, tablet táctil y dos impresoras térmicas.
+S/ 3,150.00
+Software
+Licencia e implementación inicial de la plataforma POS/ERP.
+S/ 1,350.00
+Costo inicial de producción e implementación del MVP
+Suma de equipos, software y puesta en marcha, conforme al presupuesto del informe.
+S/ 4,500.00
+	
+	
+	
+	
+	
+	Inversiones en maquinarias y equipo
+	Para poner en marcha la solución en el local piloto de Multipizza, se ha estimado la adquisición del siguiente equipamiento básico:
+	
+	Categoría
+	Descripción / Equipo
+	Cantidad
+	Costo Estimado
+	Equipos
+	Computadora / Terminal POS para la caja principal 
+	1 Unidad
+	S/ 1,800.00 
+	Equipos
+	Tablet táctil para la toma de comandas y consulta en cocina 
+	1 Unidad
+	S/ 650.00 
+	Equipos
+	Impresora térmica para emisión de boletas en caja 
+	1 Unidad
+	S/ 350.00 
+	Equipos
+	Impresora térmica para comandas en la zona de producción 
+	1 Unidad
+	S/ 350.00 
+	Software
+	Licencia e implementación inicial de la plataforma POS/ERP 
+	1 Sistema
+	S/ 1,350.00 
+	TOTAL
+	Inversión requerida en hardware y software 
+	–
+	S/ 4,500.00 (aprox.) 
+	
+	
+	Presupuesto de inversión
+	
+	La inversión total para iniciar el proyecto asciende a S/ 4,500.00. Este monto cubre la compra de los equipos de cómputo básicos, la puesta a punto del sistema en la nube y la carga inicial del catálogo de insumos y recetas, representando un presupuesto accesible y rentable para una MYPE. 
+	
+	Plan de Gestión de Personas
+	
+	Equipo de proyecto
+	El equipo del proyecto está conformado por estudiantes de la Escuela Profesional de Ingeniería de Sistemas de la Universidad César Vallejo. A continuación, se detallan los integrantes y los roles asignados para el diseño e implementación del sistema POS/ERP en la nube:
+	Líder de Proyecto / Project Manager (Victor Manuel Luna Lopez): Encargado de la planificación general, supervisión del cronograma, coordinación entre las distintas áreas de trabajo y la relación con el cliente piloto (Pizzería Multipizza).
+	Arquitecto de Software y Backend (Carlos Delpiero Dueñas Guzman): Responsable del diseño de la infraestructura del sistema en la nube, configuración de la base de datos y desarrollo de los servicios web principales.
+	Desarrollador Frontend e Interfaz (Jaime Jhordano Chumbile Huaire): Encargado del diseño UX/UI para las interfaces de caja, comanda táctil de cocina y vistas administrativas, garantizando una usabilidad intuitiva para el personal.
+	Especialista en Datos e Inventarios (Jhefferson Javier Barrientos Lupu): Responsable de la lógica de negocio para la gestión de stock, configuración del método de rotación PEPS/FIFO, registro de mermas y alertas automáticas de vencimiento.
+	Analista de Calidad (QA) y Soporte Técnico (Joel Manuel Cornejo Villaorduña): Encargado de la ejecución de pruebas del prototipo (MVP), control de errores, instalación de hardware básico en el local piloto y capacitación al personal operativo.
+	Estructura organizacional
+	La estructura del equipo responde a una organización funcional y orientada a proyectos tecnológicos, con comunicación horizontal y una distribución clara de responsabilidades:
+	
+	Funciones
+	
+	El desarrollo e implementación del sistema POS/ERP en la nube para la Pizzería Multipizza requiere una delimitación clara de responsabilidades operativas y técnicas entre los integrantes del equipo:
+	
+	Líder de Proyecto / Project Manage: Se encarga de la planificación estratégica del alcance, la elaboración del cronograma, el control de los hitos del proyecto y el enlace directo con la administración de la pizzería para el levantamiento de información.
+	Arquitecto de Software y Backend: Es responsable del diseño lógico de la infraestructura en la nube, el modelado y optimización de la base de datos relacional y el desarrollo de las APIs para la comunicación del sistema.
+	
+	Desarrollador Frontend e Interfaz : Se enfoca en el diseño de la experiencia de usuario (UX/UI) para los módulos de caja y cocina, asegurando que la interfaz sea visualmente intuitiva, responsiva y adaptable a computadoras y pantallas táctiles.
+	Especialista en Datos e Inventarios: Tiene a su cargo la codificación de los algoritmos para el control de stock bajo el método de rotación PEPS/FIFO, la configuración del sistema automatizado de alertas de vencimiento y la carga inicial del catálogo de insumos.
+	Analista de Calidad (QA) y Soporte Técnico: Ejecuta los planes de pruebas funcionales para mitigar errores en el prototipo, se encarga de la instalación del hardware en el local piloto y realiza la capacitación del personal operativo.
+	
+	
+	
+	Presupuesto de Gestión de Personas
+	Este presupuesto cubre las actividades necesarias para capacitar al equipo técnico y al personal de Multipizza, coordinar el seguimiento del piloto, preparar materiales de apoyo y brindar acompañamiento inicial. Los montos corresponden a gastos de capacitación, logística y soporte; no incluyen sueldos ni remuneraciones de los integrantes. 
+	
+	
+Concepto
+Detalle / alcance
+Monto estimado
+Capacitación del equipo técnico
+Sesiones sobre herramientas, seguridad básica y flujo de trabajo del proyecto.
+S/ 300.00
+Capacitación del personal de Multipizza
+Práctica de registro de insumos, pedidos, mermas y alertas.
+S/ 250.00
+Coordinación y reuniones
+Materiales y logística para reuniones de seguimiento y validación.
+S/ 150.00
+Manuales y materiales de apoyo
+Guías rápidas, fichas de operación y material de consulta.
+S/ 100.00
+Acompañamiento y soporte inicial
+Asistencia durante la puesta en marcha y resolución de dudas del piloto.
+S/ 400.00
+Subtotal de actividades
+
+S/ 1,200.00
+Contingencia (10%)
+Reserva equivalente al 10% del subtotal de actividades.
+S/ 120.00
+TOTAL DEL PRESUPUESTO
+Gastos de Gestión de Personas; no comprende remuneraciones.
+S/ 1,320.00
+	
+	El presupuesto total de Gestión de Personas es S/ 1,320.00. Esta partida se mantiene separada de la inversión de S/ 4,500.00 indicada para equipos y software en el apartado 7.3. 
+	
+	
+	Plan de Financiamiento
+	
+	Flujo de Caja: Proyección de ventas, costos y presupuesto
+	
+	Con el propósito de verificar la liquidez y el sustento económico de la plataforma POS/ERP ligera en la nube para Multipizza y su posterior despliegue en locales de Comas y Ventanilla, se elabora una proyección financiera a 3 años a partir de los criterios ya establecidos en el informe:
+			
+	Capital inicial (Año 0): Asciende a S/ 5,820.00, integrando los S/ 4,500.00 de hardware básico de caja y cocina junto con la licencia e implementación inicial del sistema (terminal POS, tablet táctil, dos impresoras térmicas y plataforma POS/ERP), más los S/ 1,320.00 del presupuesto de gestión de personas (capacitaciones, coordinación, materiales de apoyo, acompañamiento inicial y reserva de contingencia del 10%).
+	Entradas por ventas (esquema SaaS): Se calculan bajo un cobro único de S/ 800.00 por instalación en cada nuevo establecimiento y una cuota mensual de S/ 150.00 por el servicio en la nube. Para el Año 1 se estiman 5 pizzerías (empezando con Multipizza como piloto y sumando locales gradualmente, con S/ 6,250.00 de ingresos); para el Año 2, 15 pizzerías (10 altas nuevas a S/ 800 = S/ 8,000 más suscripciones acumuladas del año por S/ 21,600, totalizando S/ 29,600.00); y para el Año 3, 30 pizzerías (15 altas nuevas a S/ 800 = S/ 12,000 más suscripciones acumuladas del año por S/ 43,200, sumando S/ 55,200.00).
+	Costos de operación: Comprenden nube, base de datos, respaldos, conectividad y asistencia técnica continua, proyectados en S/ 1,440.00 en el Año 1, S/ 3,200.00 en el Año 2 y S/ 5,400.00 en el Año 3.
+	Gastos administrativos, comerciales y tributarios: Consideran visitas comerciales y demostraciones en pizzerías de Comas y Ventanilla, formalización e impuestos correspondientes, estimados en S/ 1,200.00 para el Año 1, S/ 3,600.00 para el Año 2 y S/ 6,800.00 para el Año 3.
+	
+Rubro (en S/) 
+Año 0 
+Año 1
+Año 2
+Año 3
+(+) Ingresos por Ventas (Instalación y Mensualidades) 
+S/ 0.00 
+S/ 6,250.00 
+S/ 29,600.00 
+S/ 55,200.00 
+(-) Costos Operativos (Nube, Mantenimiento y Soporte) 
+S/ 0.00 
+-S/ 1,440.00 
+-S/ 3,200.00 
+-S/ 5,400.00 
+(-) Gastos Adm., Comerciales e Impuestos 
+S/ 0.00 
+-S/ 1,200.00 
+-S/ 3,600.00 
+-S/ 6,800.00 
+(-) Inversión Inicial (Equipos, Software y Personas) 
+-S/ 5,820.00 
+S/ 0.00 
+S/ 0.00 
+S/ 0.00 
+(=) Flujo de Caja Neto 
+-S/ 5,820.00 
+S/ 3,610.00 
+S/ 22,800.00 
+S/ 43,000.00 
+Flujo de Caja Acumulado 
+-S/ 5,820.00 
+-S/ 2,210.00 
+S/ 20,590.00 
+S/ 63,590.00 
+	
+	Cálculo paso a paso del Flujo Neto y Acumulado:
+	Año 0: 0-0-0-5,820=-S/5,820.00 (Flujo acumulado: -S/5,820.00).
+	Año 1: 6,250-1,440-1,200=+S/3,610.00 (Flujo acumulado: -5,820+3,610=-S/2,210.00).
+	Año 2: 29,600-3,200-3,600=+S/22,800.00 (Flujo acumulado: -2,210+22,800=+S/20,590.00).
+	Año 3: 55,200-5,400-6,800=+S/43,000.00 (Flujo acumulado: 20,590+43,000=+S/63,590.00).
+	Interpretación del Flujo de Caja
+	Al término del Año 1, el negocio logra un saldo neto positivo de S/ 3,610.00, aunque el acumulado registra -S/ 2,210.00 frente al desembolso inicial de S/ 5,820.00. Ese saldo restante se recupera en los primeros meses del Año 2 conforme se suman más pizzerías y crecen las suscripciones recurrentes, alcanzando S/ 20,590.00 acumulados al cierre del segundo año y S/ 63,590.00 al final del tercero. A nivel interno en Multipizza, el control de inventarios y la disminución de mermas refuerzan la viabilidad operativa sin requerir una inversión inicial alta.
+	
+	VAN, TIR, Tiempo de recuperación.
+	Para evaluar la rentabilidad se utilizan los flujos netos estimados del proyecto: Año 0 = -S/ 5,820.00; Año 1 = S/ 7,360.00; Año 2 = S/ 19,200.00; Año 3 = S/ 40,300.00. Se adopta una tasa de descuento referencial del 15% anual, definida como supuesto de evaluación académica y no como una tasa bancaria cotizada.
+	Valor Actual Neto (VAN): se calcula descontando los flujos de los años 1, 2 y 3 al 15% y restando la inversión inicial. El VAN estimado es S/ 48,708.24. Al ser mayor que cero, indica que, bajo los supuestos utilizados, el proyecto generaría valor por encima de la tasa mínima de rendimiento considerada.
+	Tasa Interna de Retorno (TIR): es la tasa que hace que el VAN sea igual a cero. Con los flujos proyectados, la TIR aproximada es 207.21% anual. Este resultado es elevado debido a que la inversión inicial es reducida frente a los ingresos proyectados; debe interpretarse con prudencia y no como una rentabilidad garantizada.
+	Tiempo de recuperación (payback simple): la inversión inicial de S/ 5,820.00 se recuperaría durante el primer año. Si el flujo neto del Año 1 se distribuye de manera uniforme, el plazo aproximado es 9.5 meses. En la práctica, la recuperación dependerá del calendario real de incorporación de clientes, los pagos efectivos y los costos no previstos.
+	Nota metodológica: los indicadores son proyecciones antes de impuestos detallados, depreciación y variaciones de capital de trabajo. Para una evaluación empresarial definitiva se deberá incorporar el régimen tributario aplicable, comprobantes, costos reales de nube, mantenimiento y cualquier comisión de pago
+	
+	
+	
+	
+	Fuentes de financiamiento.
+	
+	La inversión inicial estimada de S/ 5,820.00 podrá financiarse mediante una combinación de aportes propios de los integrantes y recursos aportados o autorizados por el negocio piloto. La alternativa prioritaria es el financiamiento interno, debido al tamaño moderado de la inversión y a que evita asumir intereses durante la etapa de validación.
+	Fuentes propuestas:
+	• Aportes de los integrantes: contribuciones acordadas para cubrir gastos de desarrollo, pruebas, materiales y coordinación. Los montos y porcentajes deberán quedar registrados en un acta interna.
+	• Aporte de la Pizzería Multipizza: posibilidad de facilitar equipos existentes, espacio de pruebas, tiempo del personal y datos operativos autorizados. Estos aportes en especie deben valorizarse por separado y no contabilizarse nuevamente como desembolso si ya están incluidos en el presupuesto.
+	• Reinversión de ingresos: utilizar parte de las cuotas de instalación y suscripción de los primeros clientes para cubrir alojamiento, soporte, mejoras y expansión.
+	• Financiamiento externo opcional: solo si la expansión lo requiere, evaluar un crédito para MYPE o un programa de apoyo al emprendimiento, comparando tasa efectiva, comisiones, plazo y capacidad de pago antes de asumir deuda.
+	
+	Gestión de riesgos
+	
+	Plan de Gestión de Riesgos: Identificación de riesgos internos y externos.
+	
+	El plan de gestión define cómo se identificarán y controlarán las amenazas que podrían afectar el alcance, tiempo, costo o calidad de la implementación del sistema POS/ERP en la nube para la Pizzería Multipizza.
+	Riesgos Internos (Bajo el control del equipo del proyecto):
+	R01 (Técnico): Fallas o retrasos en el desarrollo del Producto Mínimo Viable (MVP), específicamente en la configuración del algoritmo de rotación PEPS/FIFO o en las alertas automáticas de vencimiento.
+	R02 (Recursos Humanos / Usuario): Dificultad de adaptación o resistencia al cambio por parte del personal de cocina y caja de Multipizza, derivado de su poca experiencia previa en el uso de herramientas informáticas.
+	R03 (Gestión / Alcance): Corrupción del alcance (Scope Creep) originada si la administración de la pizzería solicita añadir módulos no planificados en la etapa piloto (por ejemplo, facturación electrónica avanzada o integración con apps de delivery) antes de estabilizar las funciones básicas.
+	Riesgos Externos (Fuera del control del equipo del proyecto):
+	R04 (Infraestructura / Tecnológico): Interrupciones prolongadas en la conexión a Internet en el local de Comas o caídas del servidor del proveedor en la nube, lo que paralizaría el control de pedidos y stock en tiempo real durante las horas punta.
+	R05 (Económico): Fluctuaciones en el tipo de cambio o inflación que incrementen el costo de las licencias de la nube o encarezcan la compra del hardware requerido (terminales POS, tablets e impresoras térmicas).
+	R06 (Mercado): Aparición rápida de nuevas plataformas POS competidoras en Lima Norte con precios más agresivos que amenacen la escalabilidad del sistema hacia otras MIPYMES tras finalizar el piloto.
+	
+	Herramientas para la gestión de riesgos:
+	Se utilizarán herramientas sencillas que permitan identificar, priorizar, monitorear y documentar los riesgos durante el desarrollo y la puesta en marcha:
+	• Matriz de probabilidad e impacto: cada riesgo se calificará de 1 a 5 en probabilidad y de 1 a 5 en impacto. El nivel se obtiene multiplicando ambos valores: 1–5 bajo, 6–12 medio y 13–25 alto.
+	• Registro de riesgos: documento con código, descripción, causa, consecuencia, responsable, nivel, respuesta, fecha de revisión y estado.
+	• Lista de verificación técnica: revisión de respaldos, disponibilidad del servidor, permisos, seguridad, conectividad, impresoras y funcionamiento de los módulos.
+	• Pruebas funcionales y de aceptación: escenarios de ingreso de insumos, consumo por recetas, salida por venta, registro de merma, vencimientos, PEPS/FIFO y pedidos.
+	• Reuniones de seguimiento: revisión semanal del estado de riesgos durante el desarrollo y revisión diaria durante la primera semana del piloto.
+	Priorización inicial propuesta: R01 técnico (probabilidad 3 × impacto 5 = 15, alto); R02 adaptación del personal (4 × 3 = 12, medio); R03 ampliación del alcance (3 × 4 = 12, medio); R04 caída de Internet o nube (3 × 5 = 15, alto); R05 aumento de costos (3 × 3 = 9, medio); R06 competencia (3 × 3 = 9, medio). Estas puntuaciones son una evaluación inicial del equipo y deberán actualizarse con evidencia del piloto.
+	Responsables: el líder del proyecto consolida el registro; el arquitecto atiende riesgos de infraestructura y seguridad; el desarrollador frontend verifica la usabilidad; el especialista de inventarios valida PEPS/FIFO, stock y vencimientos; y QA registra incidencias y resultados de pruebas.
+	• Plan de contingencia y respaldos: copias de seguridad periódicas y procedimiento temporal en papel o archivo local cuando se interrumpa Internet. Los registros manuales deberán ingresarse y conciliarse cuando el servicio se restablezca.
+	
+	
+	
+	
+	Estrategias de respuesta a los riesgos
+	R01 – Fallas técnicas del MVP: reducir el riesgo mediante entregas pequeñas, control de versiones, pruebas unitarias y de integración, revisión del cálculo de stock y pruebas con datos de ejemplo. Si una función crítica falla, se deshabilitará temporalmente y se utilizará el procedimiento manual controlado.
+	R02 – Resistencia o dificultad de uso: mitigar con capacitación práctica por rol, manuales breves, demostraciones y acompañamiento durante el piloto. Se recogerán observaciones del personal y se simplificarán las pantallas que generen errores.
+	R03 – Ampliación no controlada del alcance: evitar incorporando una lista de funciones priorizadas y un procedimiento de solicitud de cambios. Las funciones no esenciales, como facturación electrónica avanzada o integración con aplicaciones de delivery, quedarán para fases posteriores.
+	R04 – Interrupción de Internet o nube: mitigar con proveedor de alojamiento confiable, monitoreo, respaldos y protocolo de contingencia. Durante la caída se registrarán temporalmente pedidos y movimientos en un formato autorizado y luego se conciliarán para evitar duplicidades.
+	R05 – Incremento de costos: mitigar comparando proveedores, utilizando tecnologías de código abierto cuando sea viable, revisando el consumo de recursos y reservando contingencia. Cualquier variación deberá aprobarse antes de modificar el presupuesto.
+	R06 – Competencia con precios menores: responder diferenciando el servicio por facilidad de uso, control PEPS/FIFO, alertas de vencimiento, registro de mermas, capacitación y soporte cercano a las MYPE de Lima Norte. Se revisarán periódicamente las necesidades y comentarios de los clientes.
+	Todo riesgo que se materialice deberá registrarse como incidencia, asignarse a un responsable, documentar la acción tomada y verificar que la solución no afecte los datos de inventario ni los pedidos.
+	
+	Conclusiones y recomendaciones
+	Anexos
+	Bibliografías
